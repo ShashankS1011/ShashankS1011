@@ -15,9 +15,6 @@ Software Engineer, Mobile Developer, and Data Science Enthusiast. Dedicated to b
 ## Socials & Profiles
 
 <p>
-  <a href="https://www.linkedin.com/in/shashank-singh-0a5a5322a/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
   <a href="https://leetcode.com/u/TheSusHero/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
