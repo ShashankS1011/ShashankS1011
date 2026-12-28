@@ -95,3 +95,7 @@ All-in-one kitchen companion designed to streamline cooking, meal planning, and 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:38487a,100:70a5fd&height=100&section=footer" width="100%" alt="Footer Wave" />
 </p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ShashankS1011&label=Profile%20views&style=flat&color=blue" alt="Profile views" />
+</p>
