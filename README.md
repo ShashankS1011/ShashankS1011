@@ -18,6 +18,11 @@
 
 ## Snapshot
 
+<p align="center">
+  <img src="./WOCS-ProjectAdmin-badge.png" alt="Winter of Code Social Project Admin" width="180" />
+  <img src="./WOCS-badge.png" alt="Winter of Code Social Contributor" width="180" />
+</p>
+
 - **Research & IP:** 2 published research papers, 6 published patents, and 2 registered copyrights across AI/ML, NLP, computer vision, and cloud architecture ([ORCID](https://orcid.org/0009-0007-5122-9461)).
 - **Core Focus:** Production ML & RAG pipelines, MLOps deployment, scalable backend services, and native Android engineering.
 
