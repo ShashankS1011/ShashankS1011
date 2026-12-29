@@ -13,8 +13,6 @@
   <a href="https://huggingface.co/TheSusHero"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
   <a href="https://orcid.org/0009-0007-5122-9461"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
 </p>
-<p align="center"><a href="https://orcid.org/0009-0007-5122-9461">ORCID: 0009-0007-5122-9461</a>
-</p>
 
 ---
 
