@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:38487a,100:70a5fd&height=200&section=header&text=Shashank%20Singh&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI-ML%20Engineer%20%7C%20Software%20and%20Android%20Developer%20%7C%20Published%20Researcher&descAlignY=62&descSize=16" width="100%" alt="Shashank Singh Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:38487a,100:70a5fd&height=200&section=header&text=Shashank%20Singh&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI-ML%20Engineer%20%7C%20Software%20and%20Android%20Developer&descAlignY=62&descSize=16" width="100%" alt="Shashank Singh Header" />
 </p>
 
 <p align="center">
@@ -12,6 +12,8 @@
   <a href="https://www.kaggle.com/newpythonuser"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
   <a href="https://huggingface.co/TheSusHero"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
   <a href="https://orcid.org/0009-0007-5122-9461"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
+</p>
+<p align="center"><a href="https://orcid.org/0009-0007-5122-9461">ORCID: 0009-0007-5122-9461</a>
 </p>
 
 ---
