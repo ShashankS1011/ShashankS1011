@@ -42,7 +42,7 @@
 
 ## Snapshot
 
-- **Research & IP:** 2 published research papers, 6 published patents, and 2 registered copyrights across AI/ML, NLP, computer vision, and cloud architecture ([ORCID](https://orcid.org/0009-0007-5122-9461)).
+- **Research & IP:** 3 published research papers, 6 patent applications, and 2 registered copyrights across AI/ML, NLP, computer vision, and cloud architecture ([ORCID](https://orcid.org/0009-0007-5122-9461)).
 - **Core Focus:** Production ML & RAG pipelines, MLOps deployment, scalable backend services, and native Android engineering.
 
 ---
