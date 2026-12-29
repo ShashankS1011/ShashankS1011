@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ShashankS1011"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=680&lines=Building+Production+ML+%26+RAG+Pipelines;Engineering+Native+Android+%26+Scalable+Backends;Published+AI%2FML+Researcher+%26+Inventor" alt="Typing SVG" /></a>
+  <a href="https://github.com/ShashankS1011"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=680&lines=Building+Production+ML+%26+RAG+Pipelines;Engineering+Native+Android+%26+Scalable+Backends" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
@@ -16,13 +16,29 @@
 
 ---
 
-## Snapshot
+## Badges
 
-<p align="center">
-  <img src="./WOCS-ProjectAdmin-badge.png" alt="Winter of Code Social Project Admin" width="180" />
-  <img src="./WOCS-badge.png" alt="Winter of Code Social Contributor" width="180" />
-  <img src="./swoc-season7-badge-ShashankS1011.png" alt="SWOC Season 7 Badge" width="180" />
-</p>
+<table align="center">
+  <tr>
+  <td align="center" valign="top" width="210">
+      <img src="./WOCS-ProjectAdmin-badge.png" alt="Winter of Code Social Project Admin" width="160" />
+      <br /><b>WOCS Project Admin</b>
+      <br /><sub>Managed and mentored contributors on a Winter of Code Social project.</sub>
+    </td>
+  <td align="center" valign="top" width="210">
+      <img src="./WOCS-badge.png" alt="Winter of Code Social Contributor" width="160" />
+      <br /><b>WOCS Contributor</b>
+      <br /><sub>Contributed code to Winter of Code Social open-source projects.</sub>
+    </td>
+  <td align="center" valign="top" width="210">
+      <img src="./swoc-season7-badge-ShashankS1011.png" alt="SWOC Season 7 Badge" width="160" />
+      <br /><b>SWOC Contributor</b>
+      <br /><sub>Contributed code during Social Winter of Code Season 7.</sub>
+    </td>
+  </tr>
+</table>
+
+## Snapshot
 
 - **Research & IP:** 2 published research papers, 6 published patents, and 2 registered copyrights across AI/ML, NLP, computer vision, and cloud architecture ([ORCID](https://orcid.org/0009-0007-5122-9461)).
 - **Core Focus:** Production ML & RAG pipelines, MLOps deployment, scalable backend services, and native Android engineering.
