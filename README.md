@@ -45,12 +45,19 @@
 
 ---
 
-## Featured Project
+## Featured Projects
 
 ### [Annapurna — Smart Recipe & Kitchen Assistant](https://github.com/ShashankS1011/Annapurna)
-All-in-one kitchen companion designed to streamline cooking, meal planning, and grocery management.
-- **Key Features:** Organized Recipe Vault, interactive Recipe & Kitchen Assistant, weekly meal planning, automated grocery lists, distraction-free Cooking Mode, and custom themes.
+An offline-first, privacy-focused native Android app (Android 7.0+, no ads, no account sign-ups, zero trackers) that preserves generational family recipes in a structured on-device vault. Recipes can be imported from a single YouTube, Instagram, or food-blog link, scanned from physical cookbook pages with on-device OCR, or entered manually with ingredients, steps, times, servings, and photos.
+- **Key Features:** Smart search, category filters, and ingredient-similarity recommendations; serving-size scaling with unit conversion; a hands-free cooking mode with step-by-step voice guidance, voice commands, wake-lock, and background-safe timers; a 7-day meal planner with daily nutrition summaries and a home-screen widget; pantry-aware grocery lists grouped by supermarket aisle with expiry alerts; five spice themes with light/dark modes; portable ZIP backup and restore; and support for six languages (English, Hindi, Marathi, Gujarati, Tamil, and Bengali).
+- **Tech Stack:** Java, Android (MVVM), Room/SQLite, Material Design, ExoPlayer.
 - **Repository:** [Explore Source Code](https://github.com/ShashankS1011/Annapurna)
+
+### [Advanced Hybrid RAG — Document Question Answering](https://github.com/ShashankS1011/advanced-hybrid-rag)
+A production-grade, open-source Retrieval-Augmented Generation system for asking questions over your own documents (PDF, TXT, Markdown, and DOCX) and getting fast, grounded answers with source citations. Instead of relying on a single retrieval method, it combines BM25 keyword search with dense vector search, fuses the rankings with weighted Reciprocal Rank Fusion, and then applies semantic reranking, query rewriting, and contextual compression so only the most relevant passages reach the language model.
+- **Key Features:** Hybrid BM25 + dense retrieval with weighted RRF fusion; semantic reranking and multi-document synthesis; confidence thresholding that declines to answer when retrieved context is too weak, reducing hallucinations; inline source citations; token-by-token streaming answers over Server-Sent Events through a web UI and API; and a built-in evaluation framework measuring Precision@K, Recall@K, MRR, and faithfulness (including RAGAS-style scoring).
+- **Tech Stack:** Python, FastAPI, Groq LLM inference, BM25, vector search, Docker.
+- **Repository:** [Explore Source Code](https://github.com/ShashankS1011/advanced-hybrid-rag)
 
 ---
 
