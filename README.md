@@ -31,8 +31,8 @@
       <br /><sub>Contributed code to Winter of Code Social open-source projects in 2026.</sub>
     </td>
   <td align="center" valign="top" width="210">
-      <img src="./swoc-season7-badge-ShashankS1011.png" alt="SWOC Season 7 Badge" width="160" />
-      <br /><b>SWOC Contributor</b>
+      <img src="./swoc-badge-ShashankS1011.png" alt="SWOC Season 7 Contributor 2026" width="160" />
+      <br /><b>SWOC Season 7 Contributor</b>
       <br /><sub>Contributed code during Social Winter of Code Season 7 in 2026.</sub>
     </td>
   </tr>
