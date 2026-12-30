@@ -35,4 +35,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add profile/stats.svg profile/top-langs.svg
           git diff --cached --quiet || git commit -m "Update profile stats cards"
+          git pull --rebase origin main
           git push
